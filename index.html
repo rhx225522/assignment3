@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="沉默的螺旋：一个可交互的传播学知识讲解。理解意见气候、孤立的恐惧、公开表达与媒体可见性如何互相强化。">
+  <meta name="theme-color" content="#f3f0e8">
+  <title>沉默的螺旋 | 传播学知识讲解</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23161816'/%3E%3Cpath d='M50 14C35 11 14 22 14 38c0 12 15 18 24 10 7-6 4-17-5-17-7 0-10 7-6 12' fill='none' stroke='%23f3f0e8' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='14' r='4' fill='%23ef653a'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <header class="site-header" aria-label="页面导航">
+    <a class="brand" href="#top" aria-label="回到页首">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" role="img">
+          <path d="M32 8C20 5 7 13 8 24c1 9 13 12 20 6 5-5 2-13-5-13-6 0-8 6-4 10"/>
+          <circle cx="32" cy="8" r="3"/>
+        </svg>
+      </span>
+      <span class="brand-text">传播学切片<small>Communication Notes</small></span>
+    </a>
+    <nav class="nav-links" aria-label="章节">
+      <a href="#theory">理论</a>
+      <a href="#simulation">实验</a>
+      <a href="#explainer">动态讲解</a>
+      <a href="#debate">争议</a>
+      <a href="#sources">来源</a>
+    </nav>
+    <a class="header-index" href="#sources" aria-label="阅读参考来源">REF. 01–09</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow">
+          <span>SPIRAL OF SILENCE</span>
+          <span class="eyebrow-rule"></span>
+          <span>1974</span>
+        </div>
+        <h1>沉默，<br><span>如何变成</span><em>一种声音？</em></h1>
+        <p class="hero-lead">当人们判断自己的意见正在变成少数，他们可能不再公开表达；而看得见的多数因此更像多数，进一步压低了少数发声的意愿。</p>
+        <div class="hero-definition">
+          <span class="definition-label">一句话定义</span>
+          <p>个人对<strong>意见气候</strong>的感知，会改变其<strong>公开发表意见的意愿</strong>。表达与沉默的差异会反过来制造新的意见气候。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#simulation">
+            <span>亲手推一圈螺旋</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="text-link" href="#explainer">
+            <span class="play-mini" aria-hidden="true"></span>
+            看 46 秒动态讲解
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="沉默的螺旋示意图">
+        <div class="hero-visual-label">
+          <span>意见气候</span>
+          <span>01 / 05</span>
+        </div>
+        <svg class="spiral-art" viewBox="0 0 560 560" role="img" aria-labelledby="spiralTitle spiralDesc">
+          <title id="spiralTitle">意见由外圈进入公共视野的螺旋示意</title>
+          <desc id="spiralDesc">多数意见节点以暖色靠近中心，少数意见节点以青色逐渐变淡并留在外圈。</desc>
+          <defs>
+            <clipPath id="artClip">
+              <circle cx="280" cy="280" r="239"/>
+            </clipPath>
+            <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#ef653a" stop-opacity=".92"/>
+              <stop offset="62%" stop-color="#ef653a" stop-opacity=".12"/>
+              <stop offset="100%" stop-color="#ef653a" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <g clip-path="url(#artClip)">
+            <path class="spiral-line spiral-line-a" d="M505 280c0 124-101 225-225 225S55 404 55 280 156 55 280 55s176 79 176 176-63 137-137 137-98-45-98-98 32-70 70-70 50 23 50 50-16 37-37 37"/>
+            <path class="spiral-line spiral-line-b" d="M468 114C402 47 279 51 193 137S109 348 196 434"/>
+            <circle cx="280" cy="280" r="96" fill="url(#coreGlow)"/>
+            <g class="spiral-nodes">
+              <circle class="node node-a" cx="505" cy="280" r="8"/>
+              <circle class="node node-b" cx="475" cy="168" r="6"/>
+              <circle class="node node-a" cx="438" cy="95" r="8"/>
+              <circle class="node node-b" cx="369" cy="61" r="5"/>
+              <circle class="node node-a" cx="280" cy="55" r="8"/>
+              <circle class="node node-b" cx="190" cy="68" r="5"/>
+              <circle class="node node-a" cx="112" cy="117" r="8"/>
+              <circle class="node node-b" cx="70" cy="190" r="5"/>
+              <circle class="node node-a" cx="55" cy="280" r="8"/>
+              <circle class="node node-b" cx="80" cy="372" r="5"/>
+              <circle class="node node-a" cx="132" cy="441" r="8"/>
+              <circle class="node node-b" cx="213" cy="486" r="5"/>
+              <circle class="node node-a" cx="280" cy="505" r="8"/>
+              <circle class="node node-b" cx="366" cy="468" r="5"/>
+              <circle class="node node-a" cx="447" cy="411" r="8"/>
+              <circle class="node node-b" cx="494" cy="337" r="5"/>
+              <circle class="node node-a" cx="456" cy="208" r="7"/>
+              <circle class="node node-a" cx="390" cy="155" r="7"/>
+              <circle class="node node-a" cx="319" cy="139" r="7"/>
+              <circle class="node node-b" cx="218" cy="143" r="5"/>
+              <circle class="node node-b" cx="151" cy="204" r="5"/>
+              <circle class="node node-a" cx="143" cy="279" r="7"/>
+              <circle class="node node-b" cx="166" cy="362" r="5"/>
+              <circle class="node node-a" cx="235" cy="417" r="7"/>
+              <circle class="node node-a" cx="320" cy="421" r="7"/>
+              <circle class="node node-a" cx="391" cy="370" r="7"/>
+              <circle class="node node-a" cx="419" cy="299" r="7"/>
+              <circle class="node node-a" cx="384" cy="235" r="7"/>
+              <circle class="node node-a" cx="322" cy="228" r="7"/>
+              <circle class="node node-a" cx="274" cy="271" r="7"/>
+            </g>
+          </g>
+          <g class="spiral-center">
+            <circle cx="280" cy="280" r="62"/>
+            <path d="M269 254h22a8 8 0 0 1 8 8v30h-38v-30a8 8 0 0 1 8-8Z"/>
+            <path d="M264 292h32M272 300v10M288 300v10"/>
+            <path d="M280 254v-11"/>
+          </g>
+          <g class="spiral-label">
+            <text x="355" y="99">可见的多数</text>
+            <text x="78" y="457">沉默的少数</text>
+          </g>
+        </svg>
+        <div class="hero-portrait-card">
+          <img src="assets/elisabeth-noelle-neumann.jpg" alt="伊丽莎白·诺埃勒-诺依曼在活动中的历史照片">
+          <div>
+            <span>理论提出者</span>
+            <strong>Elisabeth<br>Noelle-Neumann</strong>
+            <small>1916–2010 · 德国</small>
+          </div>
+        </div>
+        <p class="visual-note">示意图：真实意见不变，公开可见度却可能持续偏斜。</p>
+      </div>
+
+      <div class="hero-facts" aria-label="理论速览">
+        <div><span>系统论文</span><strong>1974</strong><small>Journal of Communication</small></div>
+        <div><span>理论专著</span><strong>1980 / 1984</strong><small>德文版 / 英文版</small></div>
+        <div><span>核心变量</span><strong>表达意愿</strong><small>不等于私下立场</small></div>
+        <div><span>关键心理</span><strong>孤立的恐惧</strong><small>避免被群体排斥</small></div>
+      </div>
+    </section>
+
+    <div class="concept-strip" aria-label="理论关键词">
+      <span>感知意见气候</span><i></i>
+      <span>估算孤立风险</span><i></i>
+      <span>调整公开表达</span><i></i>
+      <span>放大可见多数</span><i></i>
+      <span>形成反馈回路</span>
+    </div>
+
+    <section class="section theory-section" id="theory">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-no">01</span>
+          <p class="section-kicker">READ THE THEORY</p>
+        </div>
+        <h2>它讨论的不是“谁对”，<br>而是“谁看起来像多数”。</h2>
+      </div>
+
+      <div class="theory-layout">
+        <article class="theory-lead reveal">
+          <p class="standfirst">伊丽莎白·诺埃勒-诺依曼提出“沉默的螺旋”，是为了解释一种悖论：人们私下持有的意见并不一定消失，但它们在公共场域中会显得越来越少。</p>
+          <div class="quote-block">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <blockquote>公共意见，是我们穿在身上的社会皮肤。</blockquote>
+            <p>这一高度凝练的说法来自她 1980 年德文专著的书名副题。它强调：公共意见不仅是观念，也是人们感受社会边界、判断何种表达会遭排斥的方式。<a class="cite" href="#source-2" aria-label="来源 2">2</a></p>
+          </div>
+          <h3>原始表述的核心，不是“多数一定正确”</h3>
+          <p>诺依曼把公共意见理解为：在争议性、道德负载较强的问题上，人们认为可以公开表达而不至于孤立自己的那些态度。个体持续观察周围与媒体中的意见信号，并据此决定是否开口。<a class="cite" href="#source-1" aria-label="来源 1">1</a><a class="cite" href="#source-2" aria-label="来源 2">2</a></p>
+          <p class="emphasis-line">螺旋不是从“改变想法”开始，而是从<strong>改变表达</strong>开始。</p>
+        </article>
+
+        <figure class="portrait-feature reveal">
+          <div class="portrait-frame">
+            <img src="assets/elisabeth-noelle-neumann.jpg" alt="Elisabeth Noelle-Neumann，约 1991 年历史照片">
+            <span class="portrait-stamp">ALLENSBACH<br>RESEARCH</span>
+          </div>
+          <figcaption>
+            <strong>Elisabeth Noelle-Neumann</strong>
+            <span>1916–2010</span>
+            <p>德国政治学者、舆论研究者，阿伦斯巴赫舆论研究所创始人之一。《沉默的螺旋》最初以论文形式出现，之后扩展为专著。</p>
+            <a href="https://commons.wikimedia.org/wiki/File:Hotel_K%C3%B6nigshof_Bonn_Elisabeth_Noelle-Neumann,_Ludwig-Erhard-Stiftung.jpg" target="_blank" rel="noreferrer">照片：Bundesarchiv / Engelbert Reineke，CC BY-SA 3.0 DE</a>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="origin-grid reveal">
+        <article class="origin-card origin-1965">
+          <span class="origin-year">1965</span>
+          <div>
+            <p class="micro-label">问题起点</p>
+            <h3>选举中的“临门变化”</h3>
+            <p>诺依曼从西德联邦议院选举研究出发，追问为何公开意见与私人投票选择会出现系统性偏差。她把观察重点放在人们对“谁将获胜”的判断，而不只是“你支持谁”。<a class="cite" href="#source-2" aria-label="来源 2">2</a></p>
+          </div>
+        </article>
+        <article class="origin-card origin-1974">
+          <span class="origin-year">1974</span>
+          <div>
+            <p class="micro-label">系统论文</p>
+            <h3>“The Spiral of Silence”</h3>
+            <p>论文发表于 <em>Journal of Communication</em> 第 24 卷第 2 期，提出个人对意见气候的感知会系统性影响公开表达。这是理论最常被引用的正式发表节点。<a class="cite" href="#source-1" aria-label="来源 1">1</a></p>
+          </div>
+        </article>
+        <article class="origin-card origin-1980">
+          <span class="origin-year">1980</span>
+          <div>
+            <p class="micro-label">专著扩展</p>
+            <h3>《沉默的螺旋》</h3>
+            <p>德文专著 <em>Die Schweigespirale</em> 出版；1984 年英译本以 <em>Public Opinion – Our Social Skin</em> 为副题。理论由此从论文命题扩展为完整的舆论理论。<a class="cite" href="#source-2" aria-label="来源 2">2</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section simulation-section" id="simulation">
+      <div class="section-heading section-heading-light reveal">
+        <div>
+          <span class="section-no">02</span>
+          <p class="section-kicker">INTERACTIVE MODEL</p>
+        </div>
+        <h2>如果立场没变，<br>为什么画面会越来越“单一”？</h2>
+        <p class="section-intro">这是一个用于理解机制的教学模拟，不是原始调查数据的复刻。每个点代表一名成员：颜色是私下立场，亮度与位置变化表示是否进入公开视野。</p>
+      </div>
+
+      <div class="sim-shell reveal">
+        <div class="sim-topbar">
+          <div>
+            <span class="live-dot"></span>
+            <strong>意见气候实验室</strong>
+            <small>模拟 160 人 · 10 轮讨论</small>
+          </div>
+          <div class="round-readout">
+            <span>ROUND</span>
+            <strong id="roundValue">00</strong>
+            <span>/ 10</span>
+          </div>
+        </div>
+
+        <div class="sim-grid">
+          <aside class="sim-controls" aria-label="模拟参数">
+            <div class="control-intro">
+              <span>改变条件</span>
+              <p>观察真实意见与公开意见何时分离。</p>
+            </div>
+
+            <label class="range-control" for="actualSupport">
+              <span class="range-head">
+                <span>A 方真实支持率</span>
+                <output id="actualSupportValue" for="actualSupport">52%</output>
+              </span>
+              <input id="actualSupport" type="range" min="40" max="68" value="52" step="1">
+              <span class="range-ends"><span>40%</span><span>68%</span></span>
+            </label>
+
+            <label class="range-control" for="controversy">
+              <span class="range-head">
+                <span>议题争议度</span>
+                <output id="controversyValue" for="controversy">74</output>
+              </span>
+              <input id="controversy" type="range" min="0" max="100" value="74" step="1">
+              <span class="range-ends"><span>温和</span><span>高度对立</span></span>
+            </label>
+
+            <label class="range-control" for="isolationFear">
+              <span class="range-head">
+                <span>害怕被孤立</span>
+                <output id="isolationFearValue" for="isolationFear">68</output>
+              </span>
+              <input id="isolationFear" type="range" min="0" max="100" value="68" step="1">
+              <span class="range-ends"><span>低</span><span>高</span></span>
+            </label>
+
+            <label class="range-control" for="safety">
+              <span class="range-head">
+                <span>安全表达空间</span>
+                <output id="safetyValue" for="safety">20</output>
+              </span>
+              <input id="safety" type="range" min="0" max="100" value="20" step="1">
+              <span class="range-ends"><span>熟人围观</span><span>匿名/支持</span></span>
+            </label>
+
+            <fieldset class="segmented-control">
+              <legend>媒体可见性倾向</legend>
+              <div class="segments" role="group" aria-label="媒体可见性倾向">
+                <button type="button" data-media-bias="1" class="active" aria-pressed="true">偏向 A</button>
+                <button type="button" data-media-bias="0" aria-pressed="false">均衡</button>
+                <button type="button" data-media-bias="-1" aria-pressed="false">偏向 B</button>
+              </div>
+            </fieldset>
+
+            <div class="transport">
+              <button type="button" id="simToggle" class="button button-accent" aria-label="开始模拟">
+                <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"/></svg>
+                <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+                <span>开始</span>
+              </button>
+              <button type="button" id="simStep" class="icon-button" aria-label="推进一轮" title="推进一轮">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5v14l10-7-10-7ZM19 5v14"/></svg>
+              </button>
+              <button type="button" id="simReset" class="icon-button" aria-label="重置模拟" title="重置模拟">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M20 20v-6h-6M5.7 9A7.5 7.5 0 0 1 19 8M18.3 15A7.5 7.5 0 0 1 5 16"/></svg>
+              </button>
+            </div>
+
+            <div class="presets">
+              <span>快速情境</span>
+              <button type="button" data-preset="classic">默认螺旋</button>
+              <button type="button" data-preset="safety">匿名缓冲</button>
+              <button type="button" data-preset="reverse">反转气候</button>
+            </div>
+          </aside>
+
+          <div class="sim-stage">
+            <div class="stage-eyebrow">
+              <div class="legend">
+                <span><i class="swatch swatch-a"></i>私下支持 A</span>
+                <span><i class="swatch swatch-b"></i>私下支持 B</span>
+                <span><i class="swatch swatch-silent"></i>尚未发声</span>
+              </div>
+              <span class="stage-hint">悬停个体查看状态</span>
+            </div>
+
+            <div class="opinion-field" id="opinionField">
+              <canvas id="opinionCanvas" aria-label="意见表达模拟图"></canvas>
+              <div class="field-center" aria-hidden="true">
+                <span>公开可见</span>
+                <strong id="centerVisible">A · 56%</strong>
+                <small>公共视野</small>
+              </div>
+              <div class="agent-tooltip" id="agentTooltip" hidden></div>
+            </div>
+
+            <div class="readout-panel" aria-live="polite">
+              <article class="readout-card">
+                <span>私下的意见</span>
+                <strong><b id="privateA">52%</b> / <em id="privateB">48%</em></strong>
+                <div class="split-bar" aria-hidden="true">
+                  <i id="privateBarA"></i><i id="privateBarB"></i>
+                </div>
+                <small>立场保持不变</small>
+              </article>
+              <article class="readout-card readout-emphasis">
+                <span>屏幕上的意见</span>
+                <strong><b id="publicA">56%</b> / <em id="publicB">44%</em></strong>
+                <div class="split-bar" aria-hidden="true">
+                  <i id="publicBarA"></i><i id="publicBarB"></i>
+                </div>
+                <small id="visibilityGap">A 被看见的程度 +4 个百分点</small>
+              </article>
+              <article class="readout-card">
+                <span>仍保持沉默</span>
+                <strong><b id="silentCount">0</b> <em>人</em></strong>
+                <div class="silence-track" aria-hidden="true"><i id="silenceBar"></i></div>
+                <small id="silenceChange">第 0 轮尚未开口</small>
+              </article>
+            </div>
+
+            <div class="trend-panel">
+              <div class="trend-copy">
+                <span>十轮轨迹</span>
+                <p id="labNarrative">调整条件，然后开始十轮讨论。真实支持率固定，公开可见比例可能越走越偏。</p>
+              </div>
+              <div class="trend-chart-wrap">
+                <canvas id="trendCanvas" aria-label="真实支持率与公开表达比例的变化曲线"></canvas>
+                <div class="chart-legend">
+                  <span><i class="line-solid"></i>真实 A 支持</span>
+                  <span><i class="line-dashed"></i>公开 A 表达</span>
+                </div>
+              </div>
+            </div>
+            <p class="sr-only" id="simStatus" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-notes reveal">
+        <div><span>01</span><p><strong>真实分布</strong>是每个人未受模拟影响的私下选择。</p></div>
+        <div><span>02</span><p><strong>感知分布</strong>由上一轮可见表达、媒体偏向与议题强度共同影响。</p></div>
+        <div><span>03</span><p><strong>公开分布</strong>不是民调，而是这一轮“谁愿意被听见”的集合。</p></div>
+      </div>
+    </section>
+
+    <section class="explainer-section" id="explainer">
+      <div class="explainer-heading reveal">
+        <span class="section-no">03</span>
+        <div>
+          <p class="section-kicker">DYNAMIC EXPLAINER · 46 SEC</p>
+          <h2>五幕看懂：<br>沉默怎样制造“多数”</h2>
+        </div>
+        <p>页面内动态讲解，无需加载外部视频。拖动时间轴，可停在任意一幕。</p>
+      </div>
+
+      <div class="explainer-player reveal" id="explainerPlayer" data-scene="0">
+        <div class="explainer-screen">
+          <div class="screen-grid" aria-hidden="true"></div>
+          <div class="screen-topline">
+            <span>SPIRAL / EXPLAINER</span>
+            <span id="filmTimecode">00:00</span>
+          </div>
+
+          <div class="film-visual" aria-hidden="true">
+            <div class="film-climate">
+              <span>意见气候</span>
+              <strong id="filmClimateValue">52%</strong>
+              <small id="filmClimateLabel">A 看起来是多数</small>
+            </div>
+            <div class="film-dots" id="filmDots"></div>
+            <div class="film-rings">
+              <i></i><i></i><i></i>
+            </div>
+            <div class="film-pulse" id="filmPulse"></div>
+          </div>
+
+          <div class="film-copy" aria-live="polite">
+            <span class="film-scene-no" id="filmSceneNo">01 / 05</span>
+            <p class="film-kicker" id="filmKicker">私下立场</p>
+            <h3 id="filmTitle">一开始，两种声音都在场。</h3>
+            <p id="filmBody">A 方私下支持率为 52%，B 方为 48%。如果立刻公开表达，画面本应接近这个比例。</p>
+          </div>
+
+          <div class="film-stamp" aria-hidden="true" id="filmStamp">
+            <span>观察</span>
+            <strong>不是表态</strong>
+          </div>
+        </div>
+
+        <div class="explainer-controls">
+          <button type="button" id="filmToggle" class="film-play" aria-label="播放动态讲解">
+            <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7V5Z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+          </button>
+          <span class="film-current" id="filmElapsed">0:00</span>
+          <div class="film-timeline">
+            <input id="filmScrub" type="range" min="0" max="46" value="0" step="0.1" aria-label="动态讲解播放进度">
+            <div class="scene-marks" aria-label="跳到动态讲解场景">
+              <button type="button" data-scene-jump="0" class="active" aria-label="跳到第一幕">01</button>
+              <button type="button" data-scene-jump="1" aria-label="跳到第二幕">02</button>
+              <button type="button" data-scene-jump="2" aria-label="跳到第三幕">03</button>
+              <button type="button" data-scene-jump="3" aria-label="跳到第四幕">04</button>
+              <button type="button" data-scene-jump="4" aria-label="跳到第五幕">05</button>
+            </div>
+          </div>
+          <span class="film-duration">0:46</span>
+          <button type="button" id="filmReset" class="film-reset" aria-label="重新播放" title="重新播放">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v6h6M20 20v-6h-6M5.7 9A7.5 7.5 0 0 1 19 8M18.3 15A7.5 7.5 0 0 1 5 16"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section mechanism-section" id="mechanism">
+      <div class="section-heading reveal">
+        <div>
+          <span class="section-no">04</span>
+          <p class="section-kicker">MECHANISM</p>
+        </div>
+        <h2>四个动作，<br>组成一条反馈回路。</h2>
+      </div>
+
+      <div class="mechanism-flow reveal">
+        <article class="mechanism-step">
+          <span class="step-no">01</span>
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M15 20c6-3 12-3 18 0M17 27c5-2 9-2 14 0M21 34c2-1 4-1 6 0"/></svg>
+          </div>
+          <p class="micro-label">准统计感官</p>
+          <h3>扫描意见气候</h3>
+          <p>人们依据新闻、社交平台、熟人的态度和“未来会怎样”的判断，估计当前与正在上升的意见。</p>
+        </article>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <article class="mechanism-step">
+          <span class="step-no">02</span>
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="19" cy="21" r="2.5"/><circle cx="29" cy="21" r="2.5"/><path d="M18 31c4-3 8-3 12 0"/></svg>
+          </div>
+          <p class="micro-label">孤立的恐惧</p>
+          <h3>估算社会风险</h3>
+          <p>如果公开表达可能招致嘲讽、排斥或关系损失，人们会重新评估“说出来值不值得”。</p>
+        </article>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <article class="mechanism-step">
+          <span class="step-no">03</span>
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M18 23h12v9H18zM22 23v-4h4v4M20 32v4M28 32v4"/></svg>
+          </div>
+          <p class="micro-label">表达分化</p>
+          <h3>多数更敢说，少数更安静</h3>
+          <p>感知上的多数获得表达信心，感知上的少数降低发言频率。私下立场却不一定同时改变。</p>
+        </article>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <article class="mechanism-step">
+          <span class="step-no">04</span>
+          <div class="step-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M14 24a10 10 0 0 1 17-7M34 24a10 10 0 0 1-17 7M31 13v5h-5M17 35v-5h5"/></svg>
+          </div>
+          <p class="micro-label">可见性反馈</p>
+          <h3>沉默反过来证明多数</h3>
+          <p>缺席被误读成缺席的意见，甚至被误读成同意。下一轮判断因此更偏向看得见的一方。</p>
+        </article>
+      </div>
+
+      <div class="feedback-diagram reveal" aria-label="沉默螺旋反馈图">
+        <div class="feedback-node"><span>真实意见</span><strong>52 / 48</strong></div>
+        <span class="feedback-arrow">→</span>
+        <div class="feedback-node"><span>感知气候</span><strong>媒体 + 观察</strong></div>
+        <span class="feedback-arrow">→</span>
+        <div class="feedback-node accent-node"><span>表达分布</span><strong>谁被听见</strong></div>
+        <span class="feedback-arrow">→</span>
+        <div class="feedback-node"><span>新一轮气候</span><strong>更偏斜</strong></div>
+        <span class="feedback-loop">↺ 反馈回路</span>
+      </div>
+
+      <div class="key-distinction reveal">
+        <div class="distinction-grid" aria-hidden="true">
+          <span class="dg-label">私下态度</span>
+          <span class="dg-label">公开表达</span>
+          <div class="dg-bar private"><i style="--a:52%;--b:48%"></i><i style="--a:48%;--b:52%"></i></div>
+          <div class="dg-bar public"><i style="--a:82%;--b:18%"></i><i style="--a:18%;--b:82%"></i></div>
+          <span class="dg-arrow">不必相等 →</span>
+          <span class="dg-note">变化先发生在可见性，而不一定发生在信念。</span>
+        </div>
+        <div>
+          <p class="micro-label">最关键的区别</p>
+          <h3>沉默不是同意，<br>公开也不是全部。</h3>
+          <p>“沉默的螺旋”研究的是表达与感知的关系。一个人不发言，可能是害怕冲突、缺少支持、认为说了没用，也可能在等待时机；不能直接推断他已经改变立场。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section debate-section" id="debate">
+      <div class="section-heading section-heading-light reveal">
+        <div>
+          <span class="section-no">05</span>
+          <p class="section-kicker">EVIDENCE & DEBATE</p>
+        </div>
+        <h2>模型有解释力，<br>也有不能省略的争议。</h2>
+      </div>
+
+      <div class="evidence-layout">
+        <article class="meta-card reveal">
+          <div class="meta-header">
+            <span>2018 · 元分析</span>
+            <span>66 项研究 / 27,000+ 参与者</span>
+          </div>
+          <h3>关系存在，但平均效应并不夸张。</h3>
+          <div class="effect-grid">
+            <div class="effect-stat">
+              <strong>r = .10</strong>
+              <span>意见气候感知与表达意愿的总体正相关</span>
+            </div>
+            <div class="effect-stat strong">
+              <strong>r = .34</strong>
+              <span>与家人、朋友或邻居讨论切身议题时观测到的最大效应</span>
+            </div>
+          </div>
+          <p>Matthes、Knoll 与 von Sikorski 的元分析发现：感知到自己的意见受支持，与更愿意表达存在稳定正相关；线上与线下环境之间没有系统性差异。作者认为关系比此前想象得更稳健，而非“每一个人都必然沉默”。<a class="cite light" href="#source-5" aria-label="来源 5">5</a></p>
+          <div class="effect-scale" aria-label="效应量视觉比例">
+            <span class="scale-zero">0</span>
+            <i class="scale-average" style="--w:29%"><b>r = .10</b></i>
+            <i class="scale-max" style="--w:100%"><b>r = .34</b></i>
+          </div>
+          <small>效应量不是百分比。小效应可具有宏观意义，但不能被写成“多数总会压过少数”。</small>
+        </article>
+
+        <div class="debate-list">
+          <article class="debate-item reveal">
+            <span>01</span>
+            <div>
+              <h3>“害怕孤立”是唯一发动机吗？</h3>
+              <p>理论把孤立的恐惧放在核心位置，但后续研究也发现政治兴趣、自我效能、议题知识、群体支持与表达收益都可能影响是否开口。恐惧的测量方式也不统一。<a class="cite light" href="#source-8" aria-label="来源 8">8</a><a class="cite light" href="#source-9" aria-label="来源 9">9</a></p>
+            </div>
+          </article>
+          <article class="debate-item reveal">
+            <span>02</span>
+            <div>
+              <h3>感知与实际气候，可能互相倒置。</h3>
+              <p>人们并不是被动读取社会。自己的立场也会塑造对他人立场的判断，形成“投射”。研究因此需要区分：是看见多数后沉默，还是相信多数人与自己相同？这涉及多元无知与群体规范。</p>
+            </div>
+          </article>
+          <article class="debate-item reveal">
+            <span>03</span>
+            <div>
+              <h3>网络没有简单“终结”螺旋。</h3>
+              <p>匿名、弱关系与跨圈层连接可能降低表达成本；算法排序、可见的点赞数、围攻与回声室又可能放大气候压力。2018 年元分析未发现线上效应天然弱于线下，具体平台与情境仍需分别研究。<a class="cite light" href="#source-5" aria-label="来源 5">5</a></p>
+            </div>
+          </article>
+          <article class="debate-item reveal">
+            <span>04</span>
+            <div>
+              <h3>规范判断不能伪装成经验规律。</h3>
+              <p>把公共意见视为社会控制机制，有助于解释服从；也可能把“看起来多数”误认作“本来正确”。沉默有时是压迫的结果，而非理性共识。理论应描述机制，而不是替沉默背书。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <aside class="history-note reveal">
+        <div class="history-year">
+          <span>学术史注记</span>
+          <strong>不能跳过<br>作者的历史</strong>
+        </div>
+        <div>
+          <h3>理论的传播，不等于作者历史的清白或争议的消失。</h3>
+          <p>诺依曼在纳粹时期曾从事新闻与宣传相关工作，战前及战时文本中存在反犹表述；她战后的学术地位与这段经历长期受到批评。学界也围绕“社会控制式公共意见”与她的政治思想是否存在关联展开辩论。这既不能用来证明模型必然错误，也不能因为理论流行而被淡化。<a class="cite" href="#source-6" aria-label="来源 6">6</a></p>
+        </div>
+      </aside>
+
+      <div class="myth-strip reveal" aria-label="常见误读">
+        <div class="myth-title">
+          <span>不要把模型说成</span>
+          <strong>四个“必然”</strong>
+        </div>
+        <div class="myth-item"><span>✕</span><p><strong>必然从众</strong><br>沉默并不等于态度改变</p></div>
+        <div class="myth-item"><span>✕</span><p><strong>多数必胜</strong><br>硬核少数与支持网络可打破循环</p></div>
+        <div class="myth-item"><span>✕</span><p><strong>媒体单向操控</strong><br>受众会选择、解释与反证</p></div>
+        <div class="myth-item"><span>✕</span><p><strong>只看数量</strong><br>表达强度、话题相关性与风险同样重要</p></div>
+      </div>
+
+      <div class="interrupt-block reveal">
+        <div>
+          <p class="section-kicker">BREAK THE LOOP</p>
+          <h2>怎样让螺旋停下来？</h2>
+          <p>不是要求少数“更勇敢”，而是改变让沉默显得合理的环境。</p>
+        </div>
+        <ol class="interrupt-list">
+          <li><span>01</span><p><strong>让真实分布可见</strong>分开测量私下态度与公开表达，别把热度当支持率。</p></li>
+          <li><span>02</span><p><strong>降低表达代价</strong>提供匿名、边界、主持与反骚扰机制，让发声不只依赖个人勇气。</p></li>
+          <li><span>03</span><p><strong>提供局部支持</strong>一个可依赖的小群体，足以让少数意见不再像孤岛。</p></li>
+          <li><span>04</span><p><strong>纠正错误气候</strong>公开澄清可见性偏差，展示被算法与沉默遮蔽的意见。</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sources-section" id="sources">
+      <div class="sources-heading reveal">
+        <div>
+          <span class="section-no">06</span>
+          <p class="section-kicker">REFERENCES & METHOD</p>
+        </div>
+        <h2>讲解依据</h2>
+        <p>核心事实以同行评议论文、原始专著书目与作者历史研究为主。网络交互参数是为教学理解而设计的抽象模型。</p>
+      </div>
+
+      <div class="source-layout">
+        <ol class="source-list">
+          <li id="source-1">
+            <span class="source-num">01</span>
+            <div>
+              <p>Noelle-Neumann, E. (1974). <em>The Spiral of Silence: A Theory of Public Opinion.</em> <i>Journal of Communication</i>, 24(2), 43–51.</p>
+              <a href="https://doi.org/10.1111/j.1460-2466.1974.tb00367.x" target="_blank" rel="noreferrer">doi.org/10.1111/j.1460-2466.1974.tb00367.x</a>
+            </div>
+          </li>
+          <li id="source-2">
+            <span class="source-num">02</span>
+            <div>
+              <p>Noelle-Neumann, E. (1980). <em>Die Schweigespirale: Öffentliche Meinung – unsere soziale Haut.</em> Munich: Piper. English edition: <em>The Spiral of Silence: Public Opinion – Our Social Skin</em> (University of Chicago Press, 1984).</p>
+              <a href="https://archive.org/details/spiralofsilencep0000noel" target="_blank" rel="noreferrer">Internet Archive 书目记录</a>
+            </div>
+          </li>
+          <li id="source-3">
+            <span class="source-num">03</span>
+            <div>
+              <p>Noelle-Neumann, E. (1977). <em>Turbulences in the Climate of Opinion: Methodological Applications of the Spiral of Silence Theory.</em> <i>Public Opinion Quarterly</i>, 41(2), 143–158.</p>
+              <a href="https://doi.org/10.1086/268371" target="_blank" rel="noreferrer">doi.org/10.1086/268371</a>
+            </div>
+          </li>
+          <li id="source-4">
+            <span class="source-num">04</span>
+            <div>
+              <p>Glynn, C. J., Hayes, A. F., &amp; Shanahan, J. (1997). <em>Perceived Support for One's Opinions and Willingness to Speak Out: A Meta-Analysis of Survey Studies on the “Spiral of Silence”.</em> <i>Public Opinion Quarterly</i>, 61(3), 452–463.</p>
+              <a href="https://doi.org/10.1086/297808" target="_blank" rel="noreferrer">doi.org/10.1086/297808</a>
+            </div>
+          </li>
+          <li id="source-5">
+            <span class="source-num">05</span>
+            <div>
+              <p>Matthes, J., Knoll, J., &amp; von Sikorski, C. (2018). <em>The “Spiral of Silence” Revisited: A Meta-Analysis on the Relationship Between Perceptions of Opinion Support and Political Opinion Expression.</em> <i>Communication Research</i>, 45(1), 3–33.</p>
+              <a href="https://doi.org/10.1177/0093650217745429" target="_blank" rel="noreferrer">doi.org/10.1177/0093650217745429</a>
+            </div>
+          </li>
+          <li id="source-6">
+            <span class="source-num">06</span>
+            <div>
+              <p>Simpson, C. (1996). <em>Elisabeth Noelle-Neumann's “Spiral of Silence” and the Historical Context of Communication Theory.</em> <i>Journal of Communication</i>, 46(3), 149–173.</p>
+              <a href="https://doi.org/10.1111/j.1460-2466.1996.tb01494.x" target="_blank" rel="noreferrer">doi.org/10.1111/j.1460-2466.1996.tb01494.x</a>
+            </div>
+          </li>
+          <li id="source-7">
+            <span class="source-num">07</span>
+            <div>
+              <p>Scheufele, D. A., &amp; Moy, P. (2000). <em>Twenty-Five Years of the Spiral of Silence: A Conceptual Review and Empirical Outlook.</em> <i>International Journal of Public Opinion Research</i>, 12(1), 3–28.</p>
+              <a href="https://doi.org/10.1093/ijpor/12.1.3" target="_blank" rel="noreferrer">doi.org/10.1093/ijpor/12.1.3</a>
+            </div>
+          </li>
+          <li id="source-8">
+            <span class="source-num">08</span>
+            <div>
+              <p>Lasorsa, D. L. (1991). <em>Political Outspokenness: Factors Working against the Spiral of Silence.</em> <i>Journalism Quarterly</i>, 68(1–2), 131–140.</p>
+              <a href="https://doi.org/10.1177/107769909106800114" target="_blank" rel="noreferrer">doi.org/10.1177/107769909106800114</a>
+            </div>
+          </li>
+          <li id="source-9">
+            <span class="source-num">09</span>
+            <div>
+              <p>Hayes, A. F., Matthes, J., &amp; Eveland, W. P. (2013). <em>Stimulating the Quasi-Statistical Organ: Fear of Social Isolation Motivates the Quest for Knowledge of the Opinion Climate.</em> <i>Communication Research</i>, 40(4), 439–462.</p>
+              <a href="https://doi.org/10.1177/0093650211428608" target="_blank" rel="noreferrer">doi.org/10.1177/0093650211428608</a>
+            </div>
+          </li>
+        </ol>
+
+        <aside class="method-card reveal">
+          <span class="micro-label">阅读说明</span>
+          <h3>如何理解本页的模拟</h3>
+          <p>页面中的 160 个点是程序化生成的示意个体，参数设置用于呈现反馈方向，并非对真实人群、选举或平台数据的预测。每次重置会使用固定随机序列，便于比较不同条件下发生的变化。</p>
+          <dl>
+            <div><dt>颜色</dt><dd>个体私下意见，模拟中保持不变</dd></div>
+            <div><dt>亮度</dt><dd>该个体是否已进入公开表达</dd></div>
+            <div><dt>媒体偏向</dt><dd>影响感知气候，不直接改私下意见</dd></div>
+            <div><dt>安全空间</dt><dd>降低表达代价，可能抑制螺旋</dd></div>
+          </dl>
+          <p class="method-caution"><strong>证据边界：</strong>2018 年元分析报告的总体关系为 <i>r</i> = .10。小效应并不等于无影响，但它提醒我们：具体议题、关系网络与文化条件会改变螺旋是否发生、发生多强。</p>
+          <a class="method-link" href="#simulation">返回实验，改变一个条件 <span>↗</span></a>
+        </aside>
+      </div>
+
+      <div class="source-footnote">
+        <p>页面编写：2026 年 12 月。资料检索与内容交叉核对基于 DOI 元数据、期刊摘要、书目记录及公开历史研究。引文为中文解释性转述，关键概念保留英文原称以便检索。</p>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-mark">SP</div>
+    <p>公共意见不是天然的天气。<br>它由谁被允许说话，也被谁选择沉默所塑造。</p>
+    <div class="footer-meta">
+      <span>传播学知识讲解 / 01</span>
+      <span>HTML · CSS · JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
